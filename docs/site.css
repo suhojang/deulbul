@@ -149,6 +149,13 @@ kbd { display: inline-grid; place-items: center; min-width: 1.9rem; padding: 0 0
 /* ── 내려받기 ── */
 .get { background: var(--night); padding: 5rem 0; }
 .get .go { margin-top: 1.6rem; }
+.again { margin-top: 1.2rem; color: var(--smoke); max-width: 42rem; }
+.again b { color: var(--light); }
+.news { margin-top: 2.2rem; padding-left: 1.2rem; border-left: 3px solid var(--light); max-width: 42rem; }
+.news .when { color: var(--smoke); }
+.news ul { margin: 0.6rem 0 0.4rem; padding-left: 1.1rem; list-style: disc; display: grid; gap: 0.35rem; }
+.news li::marker { color: var(--light); }
+.news summary { min-height: 2.75rem; padding: 0.5rem 0; width: fit-content; color: var(--light); cursor: pointer; }
 .facts { margin-top: 2.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 1.2rem 2rem; max-width: 58rem; }
 .facts dt { color: var(--smoke); font-size: 0.92rem; }
 .facts dd { font-weight: 600; }
@@ -157,8 +164,11 @@ kbd { display: inline-grid; place-items: center; min-width: 1.9rem; padding: 0 0
 .install { margin-top: 2.6rem; max-width: 42rem; }
 .install ol { margin: 0.7rem 0 1.2rem; padding-left: 1.3rem; list-style: decimal; display: grid; gap: 0.5rem; }
 .install ol li::marker { color: var(--light); font-weight: 600; }
+.install img { display: block; width: min(100%, 20rem); height: auto; margin: 0.7rem 0 0.9rem; border-radius: 0.7rem; }
 .install p { color: var(--smoke); }
 .install p + p { margin-top: 0.8rem; }
+.install details { margin: 0.5rem 0; }
+.install summary { min-height: 2.75rem; padding: 0.5rem 0; width: fit-content; color: var(--light); cursor: pointer; }
 
 /* ── 남는 것 ── */
 .keep { padding: 5rem 0 6rem; }
