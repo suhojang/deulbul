@@ -48,6 +48,7 @@ h1 br { display: none; }
 .intro .btn { min-height: 3.1rem; padding-inline: 1.15rem; font-size: 1.02rem; }
 .soon { margin-top: 0.7rem; max-width: 34rem; line-height: 1.6; }
 .free { margin-top: 0.3rem; color: var(--smoke); font-size: 0.95rem; }
+.now { margin-top: 0.7rem; color: var(--ash); font-size: 0.95rem; line-height: 1.55; }
 
 /* ── 체험 ── */
 /* hidden이면 단추로 초점이 갈 때 장면이 옆으로 밀린다 */
@@ -126,7 +127,8 @@ h1 br { display: none; }
 .hero { display: grid; grid-template-columns: 34% 1fr; gap: 1.2rem; align-items: start; align-content: start; }
 .hero img { width: 100%; height: 11rem; object-fit: contain; object-position: bottom; }
 .hero h3 { color: var(--c); font-size: 1.6rem; }
-.hero dl { margin-top: 0.8rem; display: grid; gap: 0.75rem; }
+.hero summary { margin-top: 0.7rem; padding: 0.55rem 0; width: fit-content; min-height: 2.75rem; color: var(--c); font-weight: 600; cursor: pointer; }
+.hero dl { margin-top: 0.3rem; display: grid; gap: 0.75rem; }
 .hero dt { display: flex; align-items: center; gap: 0.45rem; font-size: 0.92rem; color: var(--smoke); }
 .hero dt .ic { font-size: 1.35rem; color: var(--c); }
 .hero dd { line-height: 1.55; }
@@ -183,7 +185,7 @@ footer { position: relative; background: #1a2036; padding: 2rem 0 5rem; color: v
   h1 br { display: inline; }
   .tag { font-size: clamp(1.15rem, 1.6vw, 1.9rem); margin-top: 0.8vw; }
   .lead { font-size: clamp(0.98rem, 1.12vw, 1.3rem); line-height: 1.6; max-width: 26vw; }
-  .free { font-size: 0.92rem; max-width: 26vw; }
+  .free, .intro .now { font-size: 0.92rem; max-width: 26vw; }
   .scene { width: min(100vw, 150vh); translate: -50%; }
   /* 위아래와 양옆이 모두 밤하늘로 스민다 */
   .scene img, .scene::after, #fx {
@@ -205,7 +207,8 @@ footer { position: relative; background: #1a2036; padding: 2rem 0 5rem; color: v
   h1 { font-size: clamp(2.2rem, 14vh, 3.4rem); }
   .tag { font-size: 1.05rem; margin-top: 0.2rem; }
   .lead { font-size: 0.88rem; line-height: 1.5; max-width: 19rem; }
-  .free { font-size: 0.82rem; max-width: 19rem; }
+  .free, .intro .now { font-size: 0.82rem; max-width: 19rem; }
+  .intro .now { margin-top: 0.5rem; }
   .intro .go { margin-top: 0.6rem; }
   .intro .btn { min-height: 2.75rem; padding-inline: 1rem; font-size: 0.95rem; }
   .scene { width: min(100vw, 177vh); }

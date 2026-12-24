@@ -47,7 +47,8 @@
     return set;
   }
   const setField = makeField($('#field'), 0);
-  const setEnd = makeField($('#field-end'), 1);
+  // 맨 아래의 들불은 늘 끝까지 타오른다. 한 칸만 타면 잘린 그림으로 보인다
+  makeField($('#field-end'), MAX);
 
   // ── 체험 ──
   const NAME = { warden: '방패지기', ranger: '활잡이', pyre: '불꽃술사', lantern: '등불지기' };
@@ -107,7 +108,6 @@
   function light(n) {
     setField(n);
     scene.style.setProperty('--level', n);
-    if (n) setEnd(Math.max(n, 1));
   }
   for (const b of buttons) b.addEventListener('click', () => { touched = true; press(b.dataset.c); });
 
