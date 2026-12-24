@@ -217,10 +217,12 @@ footer { position: relative; background: #1a2036; padding: 2rem 0 5rem; color: v
   .dusk::after { background: linear-gradient(90deg, rgb(14 12 44 / 0.88), rgb(14 12 44 / 0.66) 30%, transparent 50%); }
   .intro { width: 42vw; padding-top: 0.8rem; padding-bottom: 1.4rem; }
   h1 { font-size: clamp(2.2rem, 14vh, 3.4rem); }
+  h1 br { display: none; }   /* 한 줄로 두어야 「새로워진 것 보기」까지 첫 화면에 든다 */
   .tag { font-size: 1.05rem; margin-top: 0.2rem; }
   .lead { font-size: 0.88rem; line-height: 1.5; max-width: 19rem; }
   .free, .intro .now { font-size: 0.82rem; max-width: 19rem; }
   .intro .now { margin-top: 0.5rem; }
+  .intro .again { margin-top: 0.45rem; font-size: 0.82rem; line-height: 1.5; max-width: 19.5rem; }
   .intro .go { margin-top: 0.6rem; }
   .intro .btn { min-height: 2.75rem; padding-inline: 1rem; font-size: 0.95rem; }
   .scene { width: min(100vw, 177vh); }
