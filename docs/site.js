@@ -342,3 +342,11 @@
     go.click();
   });
 })();
+
+/* 카카오톡 안의 브라우저에서는 파일이 받아지지 않는다는 말이 있다. 그 안에서 열렸을 때만 밖에서 열라고 알린다.
+   「바로 열어 보기」의 주소는 카카오가 약속한 것이 아니라 안 될 수 있다. 그래서 메뉴에서 여는 법을 먼저 적는다. */
+(() => {
+  if (!/KAKAOTALK/i.test(navigator.userAgent)) return;
+  document.getElementById('inapp').hidden = false;
+  document.getElementById('outside').href = `kakaotalk://web/openExternal?url=${encodeURIComponent(location.href.split('#')[0])}`;
+})();

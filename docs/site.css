@@ -150,7 +150,8 @@ kbd { display: inline-grid; place-items: center; min-width: 1.9rem; padding: 0 0
 .get { background: var(--night); padding: 5rem 0; }
 .get .go { margin-top: 1.6rem; }
 .again { margin-top: 1.2rem; color: var(--smoke); max-width: 42rem; }
-.again b { color: var(--light); }
+.again b, .again a { color: var(--light); }
+.inapp { padding: 0.9rem 1.1rem; border: 1px solid var(--light); border-radius: 0.7rem; }
 .news { margin-top: 2.2rem; padding-left: 1.2rem; border-left: 3px solid var(--light); max-width: 42rem; }
 .news .when { color: var(--smoke); }
 .news ul { margin: 0.6rem 0 0.4rem; padding-left: 1.1rem; list-style: disc; display: grid; gap: 0.35rem; }
