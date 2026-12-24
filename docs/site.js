@@ -53,7 +53,7 @@
   const NAME = { warden: '방패지기', ranger: '활잡이', pyre: '불꽃술사', lantern: '등불지기' };
   const COLOR = { warden: [255, 180, 58], ranger: [123, 214, 90], pyre: [255, 92, 158], lantern: [108, 211, 255] };
   /** 장면(1600×900)에서 무기 끝의 자리. */
-  const HAND = { pyre: [303, 640], warden: [660, 730], lantern: [884, 735], ranger: [1255, 720] };
+  const HAND = { pyre: [303, 640], warden: [660, 730], lantern: [884, 735], ranger: [1279, 728] };
   const PEOPLE = [[370, 740], [640, 760], [955, 775], [1215, 750]];
   const CORE = [800, 500];
   const PAIRS = { 'ranger+warden': 'piercingWall', 'pyre+warden': 'magmaShield', 'lantern+warden': 'citadelLight', 'pyre+ranger': 'flameArrowRain', 'lantern+ranger': 'shootingStar', 'lantern+pyre': 'dawnBlast' };
