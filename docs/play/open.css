@@ -1,0 +1,20 @@
+/* 초대 링크를 열면 나오는 한 화면. 색과 글꼴은 홈페이지(site.css)의 것을 쓰므로, 그쪽에 있는 이름을 다시 쓰지 않는다. 모닥불 곁의 친구들이 기다리는 그림 위에 할 일 하나만 둔다. */
+.call { position: relative; min-height: 100svh; display: grid; align-content: end; background: #0e0c2c; }
+.camp { position: absolute; inset: 0 0 34%; }
+.camp img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }
+.ask { position: relative; padding: 1.5rem var(--gut) calc(2.2rem + env(safe-area-inset-bottom)); }
+.ask h1 { font-size: clamp(2rem, 9vw, 3rem); line-height: 1.2; }
+.ask p { margin-top: 0.7rem; max-width: 30rem; }
+.ask .go { margin-top: 1.3rem; }
+.ask .go .btn { flex: 1 1 8rem; padding-inline: 1rem; max-width: 18rem; }
+[hidden] { display: none !important; }
+.ask .hint { color: var(--smoke); font-size: 0.95rem; }
+.ask .hint:empty { display: none; }
+/* 키가 작은 휴대폰에서는 글이 그림의 사람들을 가리지 않게 그림을 올린다 */
+@media (orientation: portrait) and (max-height: 700px) { .camp { inset: 0 0 46%; } }
+@media (orientation: landscape) {
+  .call { align-content: center; }
+  .camp { inset: 0 0 0 44%; }
+  .camp img { -webkit-mask-image: linear-gradient(90deg, transparent, #000 32%); mask-image: linear-gradient(90deg, transparent, #000 32%); }
+  .ask { max-width: calc(23rem + var(--gut)); padding-block: 1.2rem; }
+}
